@@ -1,0 +1,75 @@
+/* পুরো পেজের সেটআপ */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+/* উপরের সবুজ হেডার */
+header {
+    background-color: #006a4e; /* বাংলাদেশ পতাকার সবুজ */
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 5px solid #f42a41; /* লাল বর্ডার */
+}
+
+/* কন্টেইনার সেটআপ */
+.container {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* ভূমিকা অংশ */
+.intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* ছবির গ্যালারি গ্রিড (এক সারিতে ৩টি করে থাকবে) */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* কার্ড ডিজাইন */
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+/* মাউস নিলে কার্ড একটু নড়বে */
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* ছবির সাইজ ঠিক করা */
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain; /* ছবি যাতে ফেটে না যায় */
+    border-radius: 5px;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin-top: 15px;
+    color: #006a4e;
+}
+
+/* ফুটার বা নিচের অংশ */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #333;
+    color: white;
+    margin-top: 40px;
+}
